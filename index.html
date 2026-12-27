@@ -32,40 +32,14 @@
 </header>
 
 <style>
-.wide{position:relative}
-.wide figure{border-radius:0;aspect-ratio:16/8;max-height:78vh;width:100%}
-@media(max-width:640px){.wide figure{aspect-ratio:4/5}}
-.quote{max-width:640px;margin:0 auto;padding:9vh 22px 7vh;text-align:center}
-.quote .say{font-size:clamp(22px,3.2vw,30px)}
-.quote small{display:block;color:var(--soft);margin-top:12px;font-size:15px}
+.hero{position:relative;overflow:hidden}
+.hero img{display:block;width:100%;height:min(82vh,760px);object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,8,0) 45%,rgba(20,14,8,.62) 100%)}
+.hero p{position:absolute;left:0;right:0;bottom:0;z-index:1;max-width:900px;margin:0 auto;padding:0 22px 7vh;font-family:Fraunces,serif;font-variation-settings:"SOFT" 100;font-weight:400;font-size:clamp(40px,8vw,88px);line-height:1.02;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+@media(max-width:640px){.hero img{height:72vh}}
 </style>
-<div class="wide"><figure><img src="img/p-time.jpg" alt="A grown food forest on Aruba"></figure></div>
-<section class="quote">
-  <p class="say">Learn to read nature.</p>
-</section>
-
-<style>
-.ws{max-width:900px;margin:0 auto 10vh;padding:0 22px}
-.ws a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);text-decoration:none;background:#1e3a2c;color:#fff;border-radius:10px;overflow:hidden}
-.ws figure{border-radius:0;aspect-ratio:4/5}
-.ws div{padding:26px 28px;align-self:center}
-.ws small{display:block;opacity:.8;font-size:14px}
-.ws h2{font-size:30px;margin:4px 0 8px;color:#fff}
-.ws p{margin:0 0 12px}
-.ws span{font-weight:500}
-@media(max-width:640px){.ws a{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="ws">
-  <a href="work.html#workshops">
-    <figure><img src="img/hofi-flyer.jpg" alt="Hofi pa Hofi workshop flyer"></figure>
-    <div>
-      <small>Workshop · starting 7 January</small>
-      <h2>Hofi pa Hofi</h2>
-      <p>Garden to garden. Learn to read your garden.</p>
-      <span>Find out more →</span>
-    </div>
-  </a>
-</section>
+<section class="hero"><img src="img/g/65.jpg" alt="Children walking into a tall, green school food forest"><p>Learn to<br>read nature.</p></section>
+<div style="height:10vh"></div>
 
 <style>
 .doors{max-width:900px;margin:0 auto 12vh;padding:0 22px}
@@ -73,6 +47,8 @@
 .doors .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .doors a{text-decoration:none;display:block}
 .doors figure{aspect-ratio:4/5;margin-bottom:10px}
+.doors img{transition:transform .6s ease}
+.doors a:hover img{transform:scale(1.04)}
 .doors b{font-family:Fraunces,serif;font-weight:400;font-size:22px;display:block}
 .doors small{color:var(--soft);font-size:15px}
 .doors a:hover b,.doors a:focus-visible b{text-decoration:underline}
@@ -82,7 +58,7 @@
   <h2>Want to know more?</h2>
   <div class="grid">
     <a href="roots.html"><figure><img src="img/p-mondi.jpg" alt="Rose sitting in the mondi" style="object-position:center"></figure><b>Read the story</b><small>From a Dutch forest to Aruban soil</small></a>
-    <a href="gallery.html"><figure><img src="img/q-44.jpg" alt="A banana flower against the sky"></figure><b>See the work</b><small>Photos from the food forests</small></a>
+    <a href="gallery.html"><figure><img src="img/g/99.jpg" alt="A wheelbarrow full of harvest in front of a food forest"></figure><b>See the work</b><small>Photos from the food forests</small></a>
     <a href="work.html"><figure><img src="img/g/53.jpg" alt="Many hands preparing dry land"></figure><b>Work &amp; workshops</b><small>What has grown so far</small></a>
   </div>
 </section>
@@ -112,5 +88,24 @@
   <div class="links"><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="https://rosebarros.substack.com">Letters &amp; notes</a><a href="https://www.facebook.com/profile.php?id=61551429562020">Facebook</a><a href="https://www.instagram.com/livingsoilaruba/">Instagram</a></div>
   <small>Living Soil Aruba · Oranjestad, Aruba</small>
 </div></footer>
+
+<style>
+.pop{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:12px;max-width:340px;background:#1e3a2c;color:#fff;border-radius:12px;padding:10px 40px 10px 10px;box-shadow:0 10px 30px rgba(0,0,0,.25);text-decoration:none;animation:up .6s ease .8s both}
+.pop img{width:58px;height:72px;object-fit:cover;object-position:top;border-radius:6px;flex:none}
+.pop small{display:block;opacity:.8;font-size:13px}
+.pop b{font-family:Fraunces,serif;font-weight:500;font-size:19px;display:block;line-height:1.2}
+.pop span{font-size:14px}
+.pop button{position:absolute;top:4px;right:4px;width:32px;height:32px;border:0;background:none;color:#fff;font-size:22px;line-height:1;cursor:pointer;opacity:.8}
+.pop[hidden]{display:none}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:520px){.pop{left:12px;right:12px;bottom:12px;max-width:none}}
+@media(prefers-reduced-motion:reduce){.pop{animation:none}.doors img{transition:none}}
+</style>
+<div class="pop" id="pop" hidden><a href="work.html#workshops" style="display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none"><img src="img/hofi-flyer.jpg" alt=""><span><small>Workshop · starts 7 January</small><b>Hofi pa Hofi</b><span>Learn to read your garden →</span></span></a><button type="button" aria-label="Close">×</button></div>
+<script>
+(function(){var p=document.getElementById('pop');var end=new Date('2027-01-08T00:00:00-04:00');var shut=false;try{shut=sessionStorage.getItem('hofiClosed')==='1'}catch(e){}
+if(new Date()<end&&!shut){p.hidden=false}
+p.querySelector('button').onclick=function(){p.hidden=true;try{sessionStorage.setItem('hofiClosed','1')}catch(e){}};})();
+</script>
 </body>
 </html>

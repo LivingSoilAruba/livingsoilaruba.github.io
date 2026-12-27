@@ -45,7 +45,7 @@ const ch=[
  ['Growing','Layer by layer.',[[155,'A young tree under the Hooiberg'],[107,'The first weeks'],[108,'The first months'],[68,'A young forest'],[94,'Grown tall']]],
  ['Life returns','',[[73,'A visitor'],[39,'Cucumber in the mulch'],[43,'Banana flower'],[98,'Zinnias'],[139,'A wild swarm']]],
  ['Harvest','',[[100,'A wheelbarrow full'],[176,'Radishes from dark soil'],[188,'Cassava'],[183,'Roots from the ground'],[89,'A full basket']]],
- ['Sharing','',[[174,'Listening'],[173,'Walking the forest'],[92,'Students with their harvest'],[65,'Children in the forest']]]
+ ['Sharing','',[[174,'Listening'],[173,'Walking the forest'],[92,'Students with their harvest']]]
 ];
 const box=document.getElementById('chapters');
 box.innerHTML=ch.map(([t,d,p],k)=>`<section class="ch${k==ch.length-1?' last':''}"><div class="txt"><h2>${t}</h2>${d?`<p>${d}</p>`:''}</div><div class="frame" role="img" aria-label="${t}: ${p.map(x=>x[1]).join(', ')}">${p.map(([n,a],j)=>`<img src="img/g/${n}.jpg" alt="${a}" ${j?'loading="lazy"':''} class="${j?'':'on'}">`).join('')}${p.length>1?`<div class="dots">${p.map((x,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div>`:''}</div></section>`).join('');
