@@ -14,18 +14,26 @@
 <style>
 .head{padding-top:7vh;padding-bottom:4vh}
 .head h1{font-size:clamp(34px,6vw,54px)}
-.next{max-width:640px;margin:0 auto 9vh;padding:0 22px}
-.next div{background:#e4dac6;border-radius:8px;padding:22px 24px}
-.next small{display:block;color:var(--soft);font-size:14px}
-.next h2{font-size:28px;margin:4px 0 6px}
-.next a{font-weight:500}
+.next{max-width:900px;margin:0 auto 10vh;padding:0 22px}
+.next .card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:#1e3a2c;color:#fff;border-radius:12px;overflow:hidden;box-shadow:0 14px 40px rgba(30,58,44,.25)}
+.next figure{border-radius:0;aspect-ratio:4/5}
+.next figure img{object-position:top}
+.next .txt{padding:30px 30px;align-self:center}
+.next small{display:inline-block;background:#e9b949;color:#1e3a2c;font-weight:500;font-size:14px;padding:5px 12px;border-radius:999px;animation:hop 2.4s ease-in-out 1s infinite}
+.next h2{font-size:clamp(30px,4.5vw,44px);margin:14px 0 8px;color:#fff}
+.next p{margin:0 0 6px}
+.next .go{display:inline-block;margin-top:14px;background:#e9b949;color:#1e3a2c;text-decoration:none;font-weight:500;padding:13px 24px;border-radius:999px}
+@keyframes hop{0%,70%,100%{transform:translateY(0)}78%{transform:translateY(-7px)}86%{transform:translateY(0)}92%{transform:translateY(-3px)}}
+@media(max-width:560px){.flyers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.next .card{grid-template-columns:minmax(0,1fr)}.next figure{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.next small{animation:none}}
 .list h2{font-size:30px;margin-bottom:14px}
 .list ul{list-style:none;padding:0;margin:0 0 10vh}
 .list li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
 .list li:last-child{border-bottom:1px solid var(--line)}
 .list li b{font-weight:500;color:var(--soft)}
 .list li span small{display:block;color:var(--soft);font-size:15px}
-.flyers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:640px;margin:-6vh auto 10vh;padding:0 22px}
+.flyers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:760px;margin:-6vh auto 10vh;padding:0 22px}
 .flyers figure{aspect-ratio:3/4;background:#e4dac6}
 .flyers img{object-fit:contain}
 .photo{max-width:900px;margin:0 auto 10vh;padding:0 22px}
@@ -37,11 +45,16 @@
   <p class="soft">What has grown so far.</p>
 </header>
 
-<section class="next">
-  <div>
-    <small>Next workshop</small>
-    <h2>Hofi pa Hofi: garden to garden</h2>
-    <p>Starting 7 January 2027. <a href="https://wa.me/2975638268">Ask about a place →</a></p>
+<section class="next" id="workshops">
+  <div class="card">
+    <figure><img src="img/hofi-flyer.jpg" alt="Hofi pa Hofi workshop flyer"></figure>
+    <div class="txt">
+      <small>Next workshop</small>
+      <h2>Hofi pa Hofi</h2>
+      <p>Garden to garden. Learn to read your garden.</p>
+      <p>Starting 7 January 2027.</p>
+      <a class="go" href="https://wa.me/2975638268">Ask about a place →</a>
+    </div>
   </div>
 </section>
 
@@ -49,14 +62,13 @@
   <h2>Workshops I've organised</h2>
   <ul>
     <li><b>2015</b><span>Permaculture Design Course<small>With Beroots Permaculture from Curaçao. The first workshop I organised.</small></span></li>
-    <li><b></b><span>Introduction to beekeeping<small>With Eco Living Aruba.</small></span></li>
+    <li><b>2016</b><span>Introduction to beekeeping<small>With Eco Living Aruba.</small></span></li>
     <li><b>2022</b><span>Syntropic agroforestry, Ban Planta Awa I and II<small>With Roland van Reenen.</small></span></li>
     <li><b>2023</b><span>Train the Teacher<small>Online, with Roland van Reenen.</small></span></li>
-    <li><b>2023</b><span>Build your own food forest<small>Three workshops in three languages: Dutch with Brechtje and Oriana, Papiamento with Franklin, English with me.</small></span></li>
+    <li><b>2023</b><span>Build your own food forest<small>A hands-on workshop on how to build your own food forest.</small></span></li>
     <li><b>2023</b><span>Syntropic agroforestry workshop<small>For ASD.</small></span></li>
     <li><b>2023</b><span>World Soil Day<small>Four info sessions for Aruba Airport Authority.</small></span></li>
-    <li><b></b><span>Aruba Airport Authority<small>One more session.</small></span></li>
-    <li><b>2025</b><span>Hardin Ban Biba Bario<small>Co-organised: a syntropic workshop series at Club Kibrahacha, given by Kinsasha van der Bliek, with CEDE Aruba.</small></span></li>
+    <li><b>2025</b><span>Ban Biba Bario Project<small>Co-organised: a syntropic workshop series at Club Kibrahacha, given by Kinsasha van der Bliek, with CEDE Aruba.</small></span></li>
     <li><b>2027</b><span>Hofi pa Hofi: garden to garden</span></li>
   </ul>
 </section>
@@ -65,6 +77,7 @@
   <figure><img src="img/w-157.jpg" alt="Flyer of the 2015 permaculture workshop"></figure>
   <figure><img src="img/w-158.jpg" alt="Flyer of the beekeeping introduction"></figure>
   <figure><img src="img/w-171.jpg" alt="Flyer of Build your own food forest in three languages"></figure>
+  <figure><img src="img/hofi-flyer.jpg" alt="Flyer of Hofi pa Hofi"></figure>
 </div>
 
 <div class="photo"><figure><img src="img/g/58.jpg" alt="Workshop participants planting a food forest"></figure></div>
@@ -78,15 +91,16 @@
     <li><b>1</b><span>Government land</span></li>
     <li><b>1</b><span>High school</span></li>
     <li><b>2025</b><span>CEDE Aruba<small>Lead consultant of a regenerative program.</small></span></li>
-    <li><b>+</b><span>Private consultations</span></li>
+    <li><b>2026</b><span>Revisited every school food forest<small>With a conversation about purpose at each school.</small></span></li>
+    <li><b>Ongoing</b><span>Private consultations</span></li>
   </ul>
 </section>
 
 <section class="col list">
   <h2>Talks</h2>
   <ul>
-    <li><b>Aruba</b><span>Guest lecture, University of Aruba<small>Food Security at the Community Level.</small></span></li>
     <li><b>2024</b><span>Sustainable Education Symposium Aruba<small>Let's Plant.</small></span></li>
+    <li><b>2025</b><span>Guest lecture, University of Aruba<small>Food Security at the Community Level.</small></span></li>
     <li><b>2025</b><span>Islanders at the Helm, Curaçao</span></li>
     <li><b></b><span>A talk in the Netherlands</span></li>
   </ul>
