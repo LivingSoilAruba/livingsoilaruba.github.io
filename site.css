@@ -1,0 +1,38 @@
+:root{--bg:#f2ece0;--ink:#2b2118;--soft:#6e5f4e;--line:#2b211822;--leaf:#566f2f;--box:#f2ece0e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Karla,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3,.say{font-family:Fraunces,Georgia,serif;font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 0}
+h1,h2,h3{line-height:1.08;margin:0}
+p{margin:0 0 1.1em}
+figure{margin:0;border-radius:8px;overflow:hidden}
+.col{max-width:640px;margin:0 auto;padding:0 22px}
+.say{font-size:clamp(19px,2.6vw,25px);line-height:1.42;margin:0}
+.soft{color:var(--soft)}
+
+nav.top{max-width:900px;margin:0 auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;font-size:15px}
+nav.top b{font-family:Fraunces,serif;font-weight:500;font-size:19px}
+nav.top a{text-decoration:none}
+nav.top span{display:flex;gap:16px;flex-wrap:nowrap}
+@media(max-width:520px){nav.top{flex-direction:column;align-items:flex-start;gap:6px}nav.top span{gap:14px;font-size:14px}}
+nav.top [aria-current]{border-bottom:1.5px solid var(--ink)}
+
+.reach{padding:10vh 22px 11vh}
+.reach h2{font-size:30px;margin-bottom:14px}
+.reach a.big{display:block;font-size:20px;text-decoration:none;padding:6px 0;width:max-content;max-width:100%;border-bottom:1px solid transparent}
+.reach a.big:hover,.reach a.big:focus-visible{border-bottom-color:var(--ink);outline:none}
+.reach small{display:block;color:var(--soft);font-size:14px;margin-top:22px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.band{background:#33271c;color:#efe6d4}
+.band a{color:#efe6d4}
+.band nav.top [aria-current]{border-bottom-color:#efe6d4}
+nav.top a{white-space:nowrap}
+.foot{background:#33271c;color:#efe6d4;padding:9vh 22px 7vh}
+.foot .in{max-width:640px;margin:0 auto}
+.foot h2{font-size:30px;margin-bottom:12px;color:#fff}
+.foot a{color:#efe6d4}
+.foot a.big{display:block;font-size:20px;text-decoration:none;padding:5px 0;width:max-content;max-width:100%}
+.foot small{display:block;opacity:.7;font-size:14px;margin-top:20px}
+.foot .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:26px;font-size:15px}

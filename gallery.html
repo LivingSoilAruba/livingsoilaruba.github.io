@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See the work · Living Soil Aruba</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0..1&family=Karla:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="band"><nav class="top"><b><a href="index.html">Living Soil Aruba</a></b><span><a href="roots.html">Her story</a><a href="gallery.html" aria-current="page">See the work</a><a href="work.html">Work &amp; workshops</a><a href="#reach">Reach her</a></span></nav>
+  <div style="max-width:900px;margin:0 auto;padding:4vh 22px 7vh"><h1 style="font-size:clamp(34px,6vw,54px);color:#fff">See the work</h1><p style="opacity:.75;margin:8px 0 0">Bare ground, hands in the soil, and what grows from it.</p></div>
+</header>
+
+<style>
+.ch{max-width:1000px;margin:0 auto;padding:8vh 22px 0;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:36px;align-items:center}
+.ch:nth-child(even){grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+.ch:nth-child(even) .txt{order:2}
+.ch h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px}
+.ch p{color:var(--soft);margin:0;font-size:16px}
+.frame{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#d9cfbc;cursor:pointer}
+.frame img{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.frame img.on{opacity:1}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#fff8}
+.dots i.on{background:#fff}
+.last{padding-bottom:12vh}
+@media(max-width:700px){.ch,.ch:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}.ch:nth-child(even) .txt{order:0}}
+</style>
+<div id="chapters"></div>
+<footer class="foot" id="reach"><div class="in">
+  <h2>Reach Rose</h2>
+  <a class="big" href="mailto:livingsoilaruba@gmail.com">livingsoilaruba@gmail.com</a>
+  <a class="big" href="https://wa.me/2975638268">WhatsApp +297 563 8268</a>
+  <div class="links"><a href="index.html">Home</a><a href="roots.html">Her story</a><a href="work.html">Work &amp; workshops</a><a href="https://rosebarros.substack.com">Mondi Notes</a><a href="https://www.facebook.com/profile.php?id=61551429562020">Facebook</a><a href="https://www.instagram.com/livingsoilaruba/">Instagram</a></div>
+  <small>Living Soil Aruba · Oranjestad, Aruba</small>
+</div></footer>
+
+<script>
+{
+const ch=[
+ ['Where it started','A backyard, a compost box, a few animals.',[[1,'Evening over the mondi'],[3,'Compost box'],[182,'Chickens and a pig'],[113,'Eggs'],[19,'From the garden to the jar']]],
+ ['The bee years','Eco Living Aruba.',[[137,'A wild swarm'],[138,'Bees in the thorns'],[142,'At the market']]],
+ ['Bare ground','Where every forest begins.',[[104,'A bare schoolyard'],[36,'A forgotten strip'],[147,'Lines in the dry soil']]],
+ ['Many hands','Planting together.',[[150,'Planting day under the Hooiberg'],[55,'Palm leaves as cover'],[79,'Volunteers in a narrow strip'],[164,'A school plants its forest'],[153,'Just planted']]],
+ ['Below the soil','Where most of the work happens.',[[6,'Roots and nodules'],[102,'Fungus on old wood'],[109,'Compost'],[176,'Radishes from dark soil']]],
+ ['Growing','Layer by layer.',[[107,'The first weeks'],[108,'The first months'],[68,'A young forest'],[94,'Grown tall'],[42,'Papaya'],[155,'A young tree under the Hooiberg']]],
+ ['Life returns','',[[73,'A visitor'],[39,'Cucumber in the mulch'],[43,'Banana flower'],[98,'Zinnias'],[84,'Fruit']]],
+ ['Harvest','',[[100,'A wheelbarrow full'],[188,'Cassava'],[183,'Roots from the ground'],[189,'Beans'],[89,'A full basket']]],
+ ['Sharing','',[[174,'Listening'],[65,'Children in the forest'],[173,'Walking the forest'],[121,'Visitors at the table']]],
+ ['After the rain','',[[25,'A rainbow over a school food forest']]]
+];
+const box=document.getElementById('chapters');
+box.innerHTML=ch.map(([t,d,p],k)=>`<section class="ch${k==ch.length-1?' last':''}"><div class="txt"><h2>${t}</h2>${d?`<p>${d}</p>`:''}</div><div class="frame" role="img" aria-label="${t}: ${p.map(x=>x[1]).join(', ')}">${p.map(([n,a],j)=>`<img src="img/g/${n}.jpg" alt="${a}" ${j?'loading="lazy"':''} class="${j?'':'on'}">`).join('')}${p.length>1?`<div class="dots">${p.map((x,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div>`:''}</div></section>`).join('');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const frames=[...box.querySelectorAll('.frame')].map((f,k)=>{const imgs=[...f.querySelectorAll('img')],dots=[...f.querySelectorAll('.dots i')];let i=0,vis=false;
+ const step=()=>{if(imgs.length<2)return;imgs[i].classList.remove('on');dots[i]?.classList.remove('on');i=(i+1)%imgs.length;imgs[i].classList.add('on');dots[i]?.classList.add('on')};
+ f.addEventListener('click',step);return {f,step,get vis(){return vis},set vis(v){vis=v}}});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const fr=frames.find(x=>x.f===e.target);if(fr)fr.vis=e.isIntersecting}),{threshold:.4});
+frames.forEach(x=>io.observe(x.f));
+if(!still){let t=0;setInterval(()=>{t++;frames.forEach((x,k)=>{if(x.vis&&(t+k)%2===0)x.step()})},1800)}
+}
+</script>
+</body>
+</html>
