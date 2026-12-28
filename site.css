@@ -62,3 +62,8 @@ nav.top a{white-space:nowrap}
 @media (max-width:560px){.nums{grid-template-columns:repeat(2,1fr)}}
 .ways a.go{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:500;background:#566f2f;color:#fff}
 .latest a span{display:block;color:var(--soft);font-size:14px;margin-top:6px;line-height:1.5}
+.latest a{border:1.5px solid #2b211840;border-top:4px solid var(--leaf);background:#f7f2e8}
+.latest a:hover{border-color:var(--leaf)}
+.latest small{text-transform:uppercase;letter-spacing:.08em;font-size:11.5px;color:var(--leaf);font-weight:500}
+.latest b{display:block;font-size:24px;margin:4px 0 2px}
+.latest a span{font-size:14.5px;color:var(--soft)}
