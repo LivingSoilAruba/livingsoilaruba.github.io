@@ -68,3 +68,7 @@ nav.top a{white-space:nowrap}
 .latest b{display:block;font-size:24px;margin:4px 0 2px}
 .latest a span{font-size:14.5px;color:var(--soft)}
 .what{padding-bottom:7vh}
+.nums.two{grid-template-columns:repeat(2,1fr)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 0;color:var(--soft);font-size:15px}
+.facts b{font-family:Fraunces,serif;font-weight:400;font-size:26px;color:var(--leaf);margin-right:4px}
+@media (max-width:560px){.nums.two{grid-template-columns:repeat(2,1fr)}}
