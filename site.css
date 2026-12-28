@@ -85,7 +85,11 @@ nav.open .burger i:nth-child(2){opacity:0}
 nav.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
 .ways a{color:var(--leaf)}
-nav.top b,nav.top b a{display:inline-flex;align-items:center;gap:10px}
+nav.top b,nav.top b a{display:inline}
 nav.top .mark{width:46px;height:46px;object-fit:contain;background:#f2ece0;border-radius:50%;padding:4px;box-sizing:border-box}
-.foot .flogo{display:block;width:150px;height:auto;background:#f2ece0;border-radius:16px;padding:12px;margin:0 0 22px}
+.foot .flogo{display:inline-block;background:#f2ece0;color:#2b2118;border-radius:16px;padding:14px 22px 16px;margin:0 0 24px}
+.foot .flogo .wm{font-family:Fraunces,serif;font-weight:500;font-size:30px;line-height:1.5;white-space:nowrap}
+.foot .flogo small{display:block;margin:0;font-size:10.5px;letter-spacing:.14em;white-space:nowrap;text-transform:uppercase;color:#6e5f4e}
 @media(max-width:640px){nav.top .mark{width:42px;height:42px}}
+.wm{white-space:nowrap}
+nav.top span.wm{display:inline;gap:0}
