@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Living Soil Aruba: food forests, syntropic agroforestry and workshops on Aruba, by Rose Barros.">
+<meta property="og:title" content="Living Soil Aruba">
+<meta property="og:description" content="Learn to read nature. Food forests, syntropic agroforestry and workshops on Aruba.">
+<meta property="og:image" content="https://livingsoilaruba.github.io/img/g/65.jpg">
+
 <title>Living Soil Aruba</title>
 <meta name="claude:search" content="Home page for Living Soil Aruba and food forest designer Rose Barros on Aruba. A short introduction written about her, a large food forest photo, a pointer to her Hofi pa Hofi workshop, and four doors: her story, a page of photos, work and workshops, and contact. Earthy colour bands at top and bottom.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0..1&family=Karla:wght@400;500&display=swap">
@@ -20,7 +25,7 @@
 @media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr);gap:20px}.intro figure{width:160px;height:160px}}
 </style>
 <header class="band">
-  <nav class="top"><b>Living Soil Aruba</b><span><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="#reach">Reach her</a></span></nav>
+  <nav class="top"><b>Living Soil Aruba</b><span><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="#reach">Contact</a></span></nav>
   <div class="intro">
     <figure><img src="img/p-rose.jpg" alt="Rose Barros in a food forest"></figure>
     <div>
@@ -81,8 +86,22 @@
   </div>
 </section>
 
+<section class="latest" id="latest" hidden>
+  <h2>Latest letters &amp; notes</h2>
+  <ul></ul>
+</section>
+<script>
+fetch('latest.json',{cache:'no-store'}).then(r=>r.json()).then(ps=>{
+  const ul=document.querySelector('#latest ul');
+  ps.slice(0,3).forEach(p=>{const li=document.createElement('li'),a=document.createElement('a');a.href=p.url;
+    const d=new Date(p.date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+    a.innerHTML='<small></small><b></b>';a.querySelector('small').textContent=d;a.querySelector('b').textContent=p.title;li.appendChild(a);ul.appendChild(li);});
+  if(ps.length)document.getElementById('latest').hidden=false;
+}).catch(()=>{});
+</script>
+
 <footer class="foot" id="reach"><div class="in">
-  <h2>Reach Rose</h2>
+  <h2>Contact</h2>
   <a class="big" href="mailto:livingsoilaruba@gmail.com">livingsoilaruba@gmail.com</a>
   <a class="big" href="https://wa.me/2975638268">WhatsApp +297 563 8268</a>
   <div class="links"><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="https://rosebarros.substack.com">Letters &amp; notes</a><a href="https://www.facebook.com/profile.php?id=61551429562020">Facebook</a><a href="https://www.instagram.com/livingsoilaruba/">Instagram</a></div>
