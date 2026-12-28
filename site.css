@@ -61,3 +61,4 @@ nav.top a{white-space:nowrap}
 .numnote{font-size:14px;margin:0 0 14px}
 @media (max-width:560px){.nums{grid-template-columns:repeat(2,1fr)}}
 .ways a.go{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:500;background:#566f2f;color:#fff}
+.latest a span{display:block;color:var(--soft);font-size:14px;margin-top:6px;line-height:1.5}

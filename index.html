@@ -102,19 +102,14 @@
   </div>
 </section>
 
-<section class="latest" id="latest" hidden>
-  <h2>Latest letters &amp; notes</h2>
-  <ul></ul>
+<section class="latest" id="latest">
+  <h2>Letters &amp; notes</h2>
+  <ul>
+    <li><a href="https://rosebarros.substack.com/t/living-soul"><small>A series of seven notes</small><b>Living Soul</b><span>The earth knows how to heal. What asks for healing is us, and as we heal, the land heals with us.</span></a></li>
+    <li><a href="https://rosebarros.substack.com/t/letters"><small>Letters &amp; reports</small><b>From the work</b><span>Open letters and reports, like the Food Forest Report on Aruba's schoolyards.</span></a></li>
+    <li><a href="https://rosebarros.substack.com/t/responses"><small>Responses</small><b>On the island</b><span>Observations on what happens on the island, and what it asks of us.</span></a></li>
+  </ul>
 </section>
-<script>
-fetch('latest.json',{cache:'no-store'}).then(r=>r.json()).then(ps=>{
-  const ul=document.querySelector('#latest ul');
-  ps.slice(0,3).forEach(p=>{const li=document.createElement('li'),a=document.createElement('a');a.href=p.url;
-    const d=new Date(p.date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-    a.innerHTML='<small></small><b></b>';a.querySelector('small').textContent=d;a.querySelector('b').textContent=p.title;li.appendChild(a);ul.appendChild(li);});
-  if(ps.length)document.getElementById('latest').hidden=false;
-}).catch(()=>{});
-</script>
 
 <footer class="foot" id="reach"><div class="in">
   <h2>Contact</h2>
