@@ -31,6 +31,11 @@
 .sub p{color:var(--soft)}
 .sub a{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:500;margin:4px}
 .sub a.go{background:#566f2f;color:#fff}.sub a.read{border:1px solid var(--ink);color:var(--ink)}
+.letters .card{max-width:720px;margin:0 auto 7vh;padding:0;background:#f7f2e8;border:1.5px solid #2b211833;border-top:5px solid var(--leaf);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(43,33,24,.08)}
+.letters .card .strip{display:block;width:100%;height:200px;object-fit:cover}
+.letters .card .inner{padding:26px 28px 18px}
+.letters .card li:last-child{border-bottom:0}
+@media (max-width:560px){.letters .card{margin:0 14px 6vh}.letters .card .inner{padding:20px 18px 10px}.letters .card .strip{height:150px}}
 </style>
 
 <section class="col head">
@@ -39,7 +44,9 @@
 </section>
 
 <div class="letters">
-<section class="col list" id="living-soul">
+<section class="col list card" id="living-soul">
+  <img class="strip" src="img/g/155.jpg" alt="A young plant sprouting from mulch" loading="lazy">
+  <div class="inner">
   <h2>Living Soul</h2>
   <p class="lead2">A series of seven notes on one idea. The earth knows how to heal. What asks for healing is us: how we live with the land, and with each other. As we heal, the land heals with us.</p>
   <ul>
@@ -51,9 +58,12 @@
     <li><b>6</b><span><a href="https://rosebarros.substack.com/p/the-forest-carries-itself">The Forest Carries Itself</a><small>Letting go</small></span></li>
     <li><b>7</b><span><a href="https://rosebarros.substack.com/p/what-grows">What Grows</a><small>Abundance</small></span></li>
   </ul>
+  </div>
 </section>
 
-<section class="col list plain" id="from-the-work">
+<section class="col list plain card" id="from-the-work">
+  <img class="strip" src="img/g/164.jpg" alt="Planting a food forest in a schoolyard" loading="lazy">
+  <div class="inner">
   <h2>From the work</h2>
   <p class="lead2">Open letters and reports.</p>
   <ul>
@@ -63,9 +73,12 @@
     <li><b></b><span><a href="https://rosebarros.substack.com/p/the-food-forest-report-regenerating">The Food Forest Report</a><small>Regenerating Aruba’s schoolyards. June 2025.</small></span></li>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/syntropic-agriculture-arubas-pioneering">Syntropic Agriculture: Aruba’s Pioneering Opportunity</a><small>Written in 2022. Where it started.</small></span></li>
   </ul>
+  </div>
 </section>
 
-<section class="col list plain" id="on-the-island">
+<section class="col list plain card" id="on-the-island">
+  <img class="strip" src="img/g/32.jpg" alt="Aruban landscape with cacti" loading="lazy">
+  <div class="inner">
   <h2>On the island</h2>
   <p class="lead2">Observations and responses to what happens on the island.</p>
   <ul>
@@ -75,6 +88,7 @@
     <li><b></b><span><a href="https://rosebarros.substack.com/p/on-conservation-native-non-native">On Conservation</a><small>Native, non-native, and what we’re really afraid of. May 2026.</small></span></li>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/de-juiste-vragen-worden-gesteld-hier">De juiste vragen worden gesteld</a><small>A response to NRC on food security in the Caribbean islands, in Dutch. May 2026.</small></span></li>
   </ul>
+  </div>
 </section>
 </div>
 
