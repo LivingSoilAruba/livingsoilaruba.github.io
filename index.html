@@ -11,7 +11,7 @@
 <title>Living Soil Aruba</title>
 <meta name="claude:search" content="Home page for Living Soil Aruba and food forest designer Rose Barros on Aruba. A short introduction written about her, a large food forest photo, a pointer to her Hofi pa Hofi workshop, and four doors: her story, a page of photos, work and workshops, and contact. Earthy color bands at top and bottom.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0..1&family=Karla:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css?v=5">
+<link rel="stylesheet" href="site.css?v=6">
 </head>
 <body>
 
@@ -19,19 +19,19 @@
 .intro{max-width:900px;margin:0 auto;padding:5vh 22px 9vh;display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:center}
 .intro figure{width:230px;height:230px;border-radius:50%}
 .intro img{object-position:center 25%}
-.intro h1{font-size:clamp(38px,7vw,60px);color:#fff}
+.intro h1{font-size:clamp(46px,8.4vw,72px);color:#fff}
 .intro .role{opacity:.75;font-size:15px;margin:8px 0 18px}
 .intro p.lead{font-size:18px;max-width:34em;margin:0}
-@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr);gap:20px}.intro figure{width:160px;height:160px}}
+@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr);gap:20px;text-align:center}.intro figure{width:170px;height:170px;margin:0 auto}.intro p.lead{margin:0 auto}}
 </style>
 <header class="band">
-  <nav class="top"><b>Living Soil Aruba</b><span><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="letters.html">Letters &amp; notes</a><a href="#reach">Contact</a></span></nav>
+  <nav class="top"><b>Living Soil Aruba</b><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button><span class="menu"><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="letters.html">Letters &amp; notes</a><a href="#reach">Contact</a></span></nav>
   <div class="intro">
     <figure><img src="img/p-rose.jpg" alt="Rose Barros in a food forest"></figure>
     <div>
       <h1>Rose Barros</h1>
       <p class="role">Food forest designer · agro-ecological systems consultant</p>
-      <p class="lead">Rose came to Aruba from the Netherlands in 2007 and spent years watching the island before she planted anything. Today she designs food forests at schools, organizations and in people's gardens, where people, plants and animals each have a role to play.</p>
+      <p class="lead">Rose designs food forests on Aruba, at schools, organizations and in people's gardens, where people, plants and animals each have a role to play. She came to the island from the Netherlands in 2007 and spent years watching it before she planted anything.</p>
     </div>
   </div>
 </header>
@@ -137,5 +137,6 @@
 if(new Date()<end&&!shut){p.hidden=false}
 p.querySelector('button').onclick=function(){p.hidden=true;try{sessionStorage.setItem('hofiClosed','1')}catch(e){}};})();
 </script>
+<script id="burgerjs">(function(){var b=document.querySelector(".burger"),n=b&&b.closest("nav");if(!b)return;b.onclick=function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)};n.querySelectorAll(".menu a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false")})})})();</script>
 </body>
 </html>

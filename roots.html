@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The story · Living Soil Aruba</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0..1&family=Karla:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css?v=5">
+<link rel="stylesheet" href="site.css?v=6">
 </head>
 <body>
 
-<header class="band"><nav class="top"><b><a href="index.html">Living Soil Aruba</a></b><span><a href="roots.html" aria-current="page">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="letters.html">Letters &amp; notes</a><a href="#reach">Contact</a></span></nav></header>
+<header class="band"><nav class="top"><b><a href="index.html">Living Soil Aruba</a></b><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button><span class="menu"><a href="roots.html" aria-current="page">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="letters.html">Letters &amp; notes</a><a href="#reach">Contact</a></span></nav></header>
 
 <style>
 .head{padding-top:7vh;padding-bottom:4vh}
@@ -66,5 +66,6 @@
   <div class="links"><a href="index.html">Home</a><a href="roots.html">The story</a><a href="gallery.html">See the work</a><a href="work.html">Work &amp; workshops</a><a href="letters.html">Letters &amp; notes</a><a href="https://www.facebook.com/profile.php?id=61551429562020">Facebook</a><a href="https://www.instagram.com/livingsoilaruba/">Instagram</a></div>
   <small>Living Soil Aruba · Oranjestad, Aruba</small>
 </div></footer>
+<script id="burgerjs">(function(){var b=document.querySelector(".burger"),n=b&&b.closest("nav");if(!b)return;b.onclick=function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)};n.querySelectorAll(".menu a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false")})})})();</script>
 </body>
 </html>

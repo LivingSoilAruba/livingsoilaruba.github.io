@@ -12,10 +12,10 @@ figure{margin:0;border-radius:8px;overflow:hidden}
 .soft{color:var(--soft)}
 
 nav.top{max-width:900px;margin:0 auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;font-size:15px}
-nav.top b{font-family:Fraunces,serif;font-weight:500;font-size:19px}
+nav.top b{font-family:Fraunces,serif;font-weight:500;font-size:23px}
 nav.top a{text-decoration:none}
 nav.top span{display:flex;gap:16px;flex-wrap:nowrap}
-@media(max-width:520px){nav.top{flex-direction:column;align-items:flex-start;gap:6px}nav.top span{gap:6px 14px;font-size:14px;flex-wrap:wrap}}
+
 nav.top [aria-current]{border-bottom:1.5px solid var(--ink)}
 
 .reach{padding:10vh 22px 11vh}
@@ -72,3 +72,15 @@ nav.top a{white-space:nowrap}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 0;color:var(--soft);font-size:15px}
 .facts b{font-family:Fraunces,serif;font-weight:400;font-size:26px;color:var(--leaf);margin-right:4px}
 @media (max-width:560px){.nums.two{grid-template-columns:repeat(2,1fr)}}
+.burger{display:none}
+@media(max-width:640px){
+nav.top{position:relative;justify-content:center;padding:18px 56px}
+nav.top b{font-size:23px;text-align:center}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:5px;position:absolute;right:14px;top:14px;width:40px;height:40px;padding:0 9px;background:none;border:0;cursor:pointer;color:inherit}
+.burger i{display:block;height:2px;background:currentColor;border-radius:2px;transition:transform .25s,opacity .25s}
+nav.top .menu{display:none;flex-basis:100%;flex-direction:column;align-items:center;gap:14px;padding:16px 0 6px;font-size:17px}
+nav.top.open .menu{display:flex}
+nav.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .burger i:nth-child(2){opacity:0}
+nav.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+}
