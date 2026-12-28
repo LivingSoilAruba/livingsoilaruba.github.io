@@ -46,3 +46,18 @@ nav.top a{white-space:nowrap}
 .latest small{display:block;color:var(--soft);font-size:13px;margin-bottom:6px}
 .latest b{font-family:Fraunces,serif;font-weight:400;font-size:18px;line-height:1.3}
 .latest[hidden]{display:none}
+.what{padding-top:64px;padding-bottom:8px}
+.what h2,.ways h2{font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0 0 14px}
+.ways{max-width:980px;margin:0 auto;padding:40px 24px 10px}
+.ways h2{text-align:center}
+.ways .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.ways .grid div{background:var(--box);border:1px solid var(--line);border-top:3px solid var(--leaf);border-radius:10px;padding:18px}
+.ways b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:6px}
+.ways span{color:var(--soft);font-size:15px}
+.ways .cta{text-align:center;margin:26px 0 30px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:6px 0 8px}
+.nums p{margin:0;text-align:center;border:1px solid var(--line);border-radius:10px;padding:14px 6px;background:var(--box);font-size:14px;color:var(--soft);line-height:1.3}
+.nums b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:34px;color:var(--leaf);line-height:1.1}
+.numnote{font-size:14px;margin:0 0 14px}
+@media (max-width:560px){.nums{grid-template-columns:repeat(2,1fr)}}
+.ways a.go{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:500;background:#566f2f;color:#fff}
