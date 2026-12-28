@@ -84,3 +84,4 @@ nav.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
 nav.open .burger i:nth-child(2){opacity:0}
 nav.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
+.ways a{color:var(--leaf)}
