@@ -67,3 +67,4 @@ nav.top a{white-space:nowrap}
 .latest small{text-transform:uppercase;letter-spacing:.08em;font-size:11.5px;color:var(--leaf);font-weight:500}
 .latest b{display:block;font-size:24px;margin:4px 0 2px}
 .latest a span{font-size:14.5px;color:var(--soft)}
+.what{padding-bottom:7vh}
