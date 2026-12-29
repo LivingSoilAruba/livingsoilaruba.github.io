@@ -93,3 +93,7 @@ nav.top .mark{width:46px;height:46px;object-fit:contain;background:#f2ece0;borde
 @media(max-width:640px){nav.top .mark{width:42px;height:42px}}
 .wm{white-space:nowrap}
 nav.top span.wm{display:inline;gap:0}
+
+.seeddiv{display:flex;align-items:center;justify-content:center;gap:16px;margin:6vh auto 4vh}
+.seeddiv img{display:block;width:32px!important;height:auto;opacity:.9;flex:none}
+.seeddiv::before,.seeddiv::after{content:"";width:60px;height:1.5px;background:#6b4a2c55}
