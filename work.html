@@ -41,12 +41,29 @@
 .flyers img{object-fit:contain}
 .photo{max-width:900px;margin:0 auto 10vh;padding:0 22px}
 .photo figure{aspect-ratio:3/2}
+.how{margin-bottom:7vh}
+.how h2{font-size:26px;margin:0 0 14px}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s}
+.how li{counter-increment:s;background:#f7f2e8;border:1.5px solid #2b211833;border-top:4px solid var(--leaf);border-radius:10px;padding:16px}
+.how li::before{content:counter(s);font-family:Fraunces,serif;font-size:28px;color:var(--leaf);display:block;line-height:1}
+.how b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:18px;margin:6px 0 4px}
+.how span{font-size:14.5px;color:var(--soft);line-height:1.45}
+@media(max-width:560px){.how ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <header class="col head">
   <h1>Work &amp; workshops</h1>
   <p class="soft">What has grown so far.</p>
 </header>
+
+<section class="col how">
+  <h2>How Rose works</h2>
+  <ol>
+    <li><b>Observe</b><span>Read what the land and the people are showing.</span></li>
+    <li><b>Create the conditions</b><span>Shade, soil, water, connection.</span></li>
+    <li><b>Step back</b><span>Until the system carries itself.</span></li>
+  </ol>
+</section>
 
 <section class="next" id="workshops">
   <div class="card">
