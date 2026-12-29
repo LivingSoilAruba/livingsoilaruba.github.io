@@ -91,6 +91,12 @@
 .pband p{font-size:clamp(17px,2vw,20px);max-width:30em;margin:0;opacity:.92}
 .phase{padding-top:5vh}
 .phase details{margin-bottom:6vh}
+.openlist{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:rgba(242,236,224,.95);color:#2b2118;border:0;border-radius:999px;padding:12px 22px;font:500 16px Karla,sans-serif;cursor:pointer}
+.openlist span{font-size:19px;line-height:1}
+.phase summary{display:none!important}
+.phase{padding-top:0}
+.phase details{margin:0}
+.phase details[open]{padding:5vh 0 6vh}
 </style>
 
 <section class="col how">
@@ -132,7 +138,7 @@
 </section>
 
 <section class="pband" style="background-image:url(img/g/419.jpg);background-position:center 45%">
-  <div class="in"><span class="kick">2026 – now</span><h2>Connecting</h2><p>Bringing people, knowledge and land together, so what grew can carry itself.</p></div>
+  <div class="in"><span class="kick">2026 – now</span><h2>Connecting</h2><p>Bringing people, knowledge and land together, so what grew can carry itself.</p><button type="button" class="openlist" aria-expanded="false">See what is happening now <span>+</span></button></div>
 </section>
 <section class="col list phase">
 <details><summary>What is happening now <em>6</em></summary>
@@ -148,7 +154,7 @@
 </section>
 
 <section class="pband" style="background-image:url(img/g/336.jpg);background-position:center 55%">
-  <div class="in"><span class="kick">2022 – 2025</span><h2>Growing the network</h2><p>Syntropic agroforestry, food forests at schools and organizations, and sharing what we learned.</p></div>
+  <div class="in"><span class="kick">2022 – 2025</span><h2>Growing the network</h2><p>Syntropic agroforestry, food forests at schools and organizations, and sharing what we learned.</p><button type="button" class="openlist" aria-expanded="false">See everything in this phase (14) <span>+</span></button></div>
 </section>
 <section class="col list phase">
 <details><summary>Everything in this phase <em>14</em></summary>
@@ -191,7 +197,7 @@
 </div>
 
 <section class="pband" style="background-image:url(img/g/401.jpg);background-position:center 55%">
-  <div class="in"><span class="kick">2015 – 2018</span><h2>Preparing the ground</h2><p>Learning, sharing gardens and seeds, and finding each other.</p></div>
+  <div class="in"><span class="kick">2015 – 2018</span><h2>Preparing the ground</h2><p>Learning, sharing gardens and seeds, and finding each other.</p><button type="button" class="openlist" aria-expanded="false">See everything in this phase (5) <span>+</span></button></div>
 </section>
 <section class="col list phase">
 <details><summary>Everything in this phase <em>5</em></summary>
@@ -224,5 +230,8 @@
   <small>Living Soil Aruba · Oranjestad, Aruba</small>
 </div></footer>
 <script id="burgerjs">(function(){var b=document.querySelector(".burger"),n=b&&b.closest("nav");if(!b)return;b.onclick=function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)};n.querySelectorAll(".menu a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false")})})})();</script>
+<script>
+document.querySelectorAll('.openlist').forEach(function(b){var sec=b.closest('.pband').nextElementSibling,d=sec&&sec.querySelector('details');if(!d)return;b.onclick=function(){d.open=!d.open;b.setAttribute('aria-expanded',d.open);b.querySelector('span').textContent=d.open?'–':'+';if(d.open)sec.scrollIntoView({behavior:'smooth',block:'start'})}});
+</script>
 </body>
 </html>
