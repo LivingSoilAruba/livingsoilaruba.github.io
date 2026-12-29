@@ -103,9 +103,6 @@ nav.top span.wm{display:inline;gap:0}
 .band,.foot{background-color:#1f3a2b}
 header.band{position:relative;padding-bottom:46px;-webkit-mask-image:linear-gradient(#000,#000),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1200V24C1110 52 1010 12 900 30S690 58 560 34 330 6 210 32 60 50 0 26Z'/%3E%3C/svg%3E");-webkit-mask-size:100% calc(100% - 44px),100% 46px;-webkit-mask-position:top,bottom;-webkit-mask-repeat:no-repeat;mask-image:linear-gradient(#000,#000),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1200V24C1110 52 1010 12 900 30S690 58 560 34 330 6 210 32 60 50 0 26Z'/%3E%3C/svg%3E");mask-size:100% calc(100% - 44px),100% 46px;mask-position:top,bottom;mask-repeat:no-repeat}
 .foot{padding-top:calc(9vh + 40px);-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60H1200V30C1090 4 980 44 860 26S640 2 520 28 300 54 180 28 50 12 0 32Z'/%3E%3C/svg%3E"),linear-gradient(#000,#000);-webkit-mask-size:100% 46px,100% calc(100% - 44px);-webkit-mask-position:top,bottom;-webkit-mask-repeat:no-repeat;mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60H1200V30C1090 4 980 44 860 26S640 2 520 28 300 54 180 28 50 12 0 32Z'/%3E%3C/svg%3E"),linear-gradient(#000,#000);mask-size:100% 46px,100% calc(100% - 44px);mask-position:top,bottom;mask-repeat:no-repeat}
-.pic figure,.photo figure,.hands figure{border-radius:40px 120px 48px 110px/90px 44px 110px 50px}
-.pic:nth-of-type(2n) figure{border-radius:120px 40px 110px 48px/44px 90px 50px 110px;transform:rotate(1deg)}
-.pic:nth-of-type(2n+1) figure{transform:rotate(-1deg)}
-.flyers figure{transform:rotate(-2.5deg);box-shadow:0 10px 26px rgba(30,40,20,.18)}
-.flyers figure:nth-child(2n){transform:rotate(2deg) translateY(10px)}
+.pic figure,.photo figure,.hands figure{border-radius:24px}
+.flyers figure{border-radius:10px;box-shadow:0 8px 22px rgba(30,40,20,.14)}
 html{overflow-x:clip}
