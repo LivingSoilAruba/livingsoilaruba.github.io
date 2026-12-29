@@ -44,6 +44,16 @@
 .start{margin:22px 0 0;padding:16px 20px;background:#f7f2e8;border:1.5px solid #2b211833;border-left:5px solid var(--leaf);border-radius:10px}
 .start small{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;color:var(--leaf);font-weight:500}
 .start a{font-family:Fraunces,serif;font-size:22px;color:var(--ink);text-decoration:none}
+.band{position:relative;min-height:62svh;display:flex;align-items:flex-end;color:#fff;background:#2b2118 center/cover;margin-top:4vh;scroll-margin-top:0}
+.band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,10,.05) 25%,rgba(20,16,10,.78) 100%)}
+.band .in{position:relative;max-width:1060px;width:100%;margin:0 auto;padding:0 22px 7vh}
+.band h2{font-size:clamp(40px,7vw,80px);line-height:1;color:#fff;margin:0 0 12px}
+.band p{font-size:clamp(17px,2vw,20px);max-width:34em;margin:0;opacity:.92}
+.lst{padding-top:4vh;margin-bottom:8vh}
+.lst summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-size:16px;color:var(--leaf);font-weight:500;padding:11px 20px;border:1.5px solid #566f2f66;border-radius:999px;margin-bottom:16px}
+.lst summary::-webkit-details-marker{display:none}
+.lst summary::after{content:"+";font-size:18px;line-height:1}
+.lst details[open] summary::after{content:"–"}
 </style>
 
 <section class="col head">
@@ -51,11 +61,11 @@
 </section>
 
 <div class="letters">
-<section class="col list card" id="living-soul">
-  <img class="strip" src="img/l/soul.jpg" alt="Morning sun over the mondi" style="object-position:center 40%" loading="lazy">
-  <div class="inner">
-  <h2>Living Soul</h2>
-  <p class="lead2">A series of seven notes on one idea. The earth knows how to heal. What asks for healing is us: how we live with the land, and with each other. As we heal, the land heals with us.</p>
+<section class="band" id="living-soul" style="background-image:url(img/g/409.jpg)">
+  <div class="in"><h2>Living Soul</h2><p>A series of seven notes on one idea. The earth knows how to heal. What asks for healing is us: how we live with the land, and with each other. As we heal, the land heals with us.</p></div>
+</section>
+<section class="col list lst">
+  <details><summary>Read the 7 notes</summary>
   <ul>
     <li><b>1</b><span><a href="https://rosebarros.substack.com/p/the-thorns-are-a-message">The Thorns Are a Message</a><small>Bare ground</small></span></li>
     <li><b>2</b><span><a href="https://rosebarros.substack.com/p/what-we-compost">What We Compost</a><small>Decomposition</small></span></li>
@@ -65,14 +75,14 @@
     <li><b>6</b><span><a href="https://rosebarros.substack.com/p/the-forest-carries-itself">The Forest Carries Itself</a><small>Letting go</small></span></li>
     <li><b>7</b><span><a href="https://rosebarros.substack.com/p/what-grows">What Grows</a><small>Abundance</small></span></li>
   </ul>
-  </div>
+  </details>
 </section>
 
-<section class="col list plain card" id="from-the-work">
-  <img class="strip" src="img/l/work.jpg" alt="A new food forest planted beside a school" loading="lazy">
-  <div class="inner">
-  <h2>From the work</h2>
-  <p class="lead2">Open letters and reports.</p>
+<section class="band" id="from-the-work" style="background-image:url(img/g/413.jpg)">
+  <div class="in"><h2>From the work</h2><p>Open letters and reports.</p></div>
+</section>
+<section class="col list plain lst">
+  <details><summary>Read the 5 letters</summary>
   <ul>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/letter-to-the-food-forest-network">Letter to the Food Forest Network</a><small>May 2026.</small></span></li>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/an-open-letter-to-the-people-of-aruba">An Open Letter to the People of Aruba</a><small>On the Agri Innovation Park, Santa Rosa, and who decides. May 2026.</small></span></li>
@@ -80,14 +90,14 @@
     <li><b></b><span><a href="https://rosebarros.substack.com/p/the-food-forest-report-regenerating">The Food Forest Report</a><small>Regenerating Aruba’s schoolyards. June 2025.</small></span></li>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/syntropic-agriculture-arubas-pioneering">Syntropic Agriculture: Aruba’s Pioneering Opportunity</a><small>Written in 2022. Where it started.</small></span></li>
   </ul>
-  </div>
+  </details>
 </section>
 
-<section class="col list plain card" id="on-the-island">
-  <img class="strip" src="img/l/island.jpg" alt="People planting among the cacti" loading="lazy">
-  <div class="inner">
-  <h2>On the island</h2>
-  <p class="lead2">Observations and responses to what happens on the island.</p>
+<section class="band" id="on-the-island" style="background-image:url(img/g/421.jpg)">
+  <div class="in"><h2>On the island</h2><p>Observations and responses to what happens on the island.</p></div>
+</section>
+<section class="col list plain lst">
+  <details><summary>Read the 5 letters</summary>
   <ul>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/why-always-from-abroad">Why Always From Abroad?</a><small>August 2026.</small></span></li>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/two-days-and-the-questions-nobody">Two Days. And the Questions Nobody Is Asking.</a><small>A response to the Priva report on local food production. June 2026.</small></span></li>
@@ -95,7 +105,7 @@
     <li><b></b><span><a href="https://rosebarros.substack.com/p/on-conservation-native-non-native">On Conservation</a><small>Native, non-native, and what we’re really afraid of. May 2026.</small></span></li>
     <li><b></b><span><a href="https://rosebarros.substack.com/p/de-juiste-vragen-worden-gesteld-hier">De juiste vragen worden gesteld</a><small>A response to NRC on food security in the Caribbean islands, in Dutch. May 2026.</small></span></li>
   </ul>
-  </div>
+  </details>
 </section>
 </div>
 
