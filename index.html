@@ -14,7 +14,7 @@
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="img/icon-32.png?v=3" sizes="32x32">
 <link rel="apple-touch-icon" href="img/icon-180.png?v=3">
-<link rel="stylesheet" href="site.css?v=17">
+<link rel="stylesheet" href="site.css?v=18">
 </head>
 <body>
 
@@ -40,6 +40,8 @@ body.home{background:#f2ece0}
 .sec .kick{color:var(--leaf)}
 .body{font-size:clamp(17px,1.7vw,19px);color:#4a3e32;max-width:30em}
 .wide{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;background:#2b2118 url(img/g/94.jpg) center 40%/cover}
+.close{min-height:80svh}
+.close .acts{margin-top:26px}
 .wide::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,10,.1) 20%,rgba(20,16,10,.78) 100%)}
 .wide .in{position:relative;max-width:1060px;width:100%;margin:0 auto;padding:0 22px 10vh}
 .wide .kick{color:#e9d9b4}
@@ -124,15 +126,17 @@ body.home{background:#f2ece0}
   </div>
 </section>
 
-<section class="sec notes">
-  <span class="kick">Letters</span>
-  <h2>What I notice along the way</h2>
-  <p class="body" style="margin:0 auto">In the soil, in the forests and in the people.</p>
-  <div class="acts"><a class="btn" href="letters.html">Read the letters</a><a class="btn line" style="color:var(--ink)" href="https://rosebarros.substack.com/subscribe">Subscribe</a></div>
+<section class="wide close" style="background-image:url(img/g/88.jpg);background-position:center 35%">
+  <div class="in">
+    <span class="kick">Together</span>
+    <h2>We grow when we grow together.</h2>
+    <p>Join a workshop, invite me to your garden or team, or follow the letters to see what is growing.</p>
+    <div class="acts"><a class="btn hot" href="https://wa.me/2975638268?text=Hi%20Rose%2C%20I%20have%20an%20idea">Get in touch</a><a class="btn line" href="letters.html">Read the letters</a></div>
+  </div>
 </section>
 
 <footer class="foot" id="reach"><div class="in">
-  <div class="flogo"><span class="wm" aria-label="Living Soil Aruba">Living S<svg class="seed" width="17.6" height="43.4" viewBox="0 0 34 84" aria-hidden="true" style="vertical-align:-9.3px;margin:0 .02em"><g fill="none" stroke-linecap="round"><path d="M17 37 C17 31 17 26 17 20" stroke="#566f2f" stroke-width="2.4"/><path d="M17 66 C17 71 16 75 17 80" stroke="#6b4a2c" stroke-width="1.8"/><path d="M17 69 C13 72 10 74 7 78" stroke="#6b4a2c" stroke-width="1.5"/><path d="M17 69 C21 72 24 74 27 78" stroke="#6b4a2c" stroke-width="1.5"/><ellipse cx="17" cy="51.5" rx="12.5" ry="14" stroke="#2b2118" stroke-width="5"/></g><path d="M17 26 C10 25 5 20 4 13 C11 14 16 19 17 26 Z" fill="#566f2f"/><path d="M17 23 C23 21 28 16 30 10 C23 11 18 16 17 23 Z" fill="#7d9a45"/></svg>il Aruba</span><small>Read the land · grow the future</small></div>
+  <img class="flogo2" src="img/brand/logo-tagline-light.png" alt="Living Soil Aruba. Read the land, grow the future.">
   <h2>Contact</h2>
   <a class="big" href="mailto:livingsoilaruba@gmail.com">livingsoilaruba@gmail.com</a>
   <a class="big" href="https://wa.me/2975638268">WhatsApp +297 563 8268</a>
