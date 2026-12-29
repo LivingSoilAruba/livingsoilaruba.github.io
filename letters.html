@@ -65,6 +65,11 @@
 .sub2 .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .pband .kick{color:#e9d9b4}
 @media(max-width:760px){.intro3{grid-template-columns:minmax(0,1fr)}.intro3 figure{aspect-ratio:4/3}}
+.openlist{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:rgba(242,236,224,.95);color:#2b2118;border:0;border-radius:999px;padding:12px 22px;font:500 16px Karla,sans-serif;cursor:pointer}
+.openlist span{font-size:19px;line-height:1}
+.lst summary{display:none}
+.lst{padding-top:0;margin-bottom:0}
+.lst details[open]{padding:5vh 0 8vh}
 </style>
 
 <section class="intro3">
@@ -79,7 +84,7 @@
 
 <div class="letters">
 <section class="pband" id="living-soul" style="background-image:url(img/l/soul.jpg)">
-  <div class="in"><h2>Living Soul</h2><p>A series of seven notes on one idea. The earth knows how to heal. What asks for healing is us: how we live with the land, and with each other. As we heal, the land heals with us.</p></div>
+  <div class="in"><h2>Living Soul</h2><p>A series of seven notes on one idea. The earth knows how to heal. What asks for healing is us: how we live with the land, and with each other. As we heal, the land heals with us.</p><button type="button" class="openlist" aria-expanded="false">Read the 7 notes <span>+</span></button></div>
 </section>
 <section class="col list lst">
   <details><summary>Read the 7 notes</summary>
@@ -96,7 +101,7 @@
 </section>
 
 <section class="pband" id="from-the-work" style="background-image:url(img/g/422.jpg)">
-  <div class="in"><h2>From the work</h2><p>Open letters and reports.</p></div>
+  <div class="in"><h2>From the work</h2><p>Open letters and reports.</p><button type="button" class="openlist" aria-expanded="false">Read the 5 letters <span>+</span></button></div>
 </section>
 <section class="col list plain lst">
   <details><summary>Read the 5 letters</summary>
@@ -111,7 +116,7 @@
 </section>
 
 <section class="pband" id="on-the-island" style="background-image:url(img/g/421.jpg)">
-  <div class="in"><h2>On the island</h2><p>Observations and responses to what happens on the island.</p></div>
+  <div class="in"><h2>On the island</h2><p>Observations and responses to what happens on the island.</p><button type="button" class="openlist" aria-expanded="false">Read the 5 letters <span>+</span></button></div>
 </section>
 <section class="col list plain lst">
   <details><summary>Read the 5 letters</summary>
@@ -144,5 +149,8 @@
   <small>Living Soil Aruba · Oranjestad, Aruba</small>
 </div></footer>
 <script id="burgerjs">(function(){var b=document.querySelector(".burger"),n=b&&b.closest("nav");if(!b)return;b.onclick=function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)};n.querySelectorAll(".menu a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false")})})})();</script>
+<script>
+document.querySelectorAll('.openlist').forEach(function(b){var sec=b.closest('.pband').nextElementSibling,d=sec&&sec.querySelector('details');if(!d)return;b.onclick=function(){d.open=!d.open;b.setAttribute('aria-expanded',d.open);b.querySelector('span').textContent=d.open?'–':'+';if(d.open)sec.scrollIntoView({behavior:'smooth',block:'start'})}});
+</script>
 </body>
 </html>
