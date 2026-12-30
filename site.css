@@ -155,3 +155,4 @@ header.ph2 p{font-size:15.5px;opacity:.85}
 /* bigger text over photos */
 body .hero p{font-size:clamp(20px,2.6vw,26px);line-height:1.4;opacity:1;text-shadow:0 1px 14px rgba(0,0,0,.5)}
 body .wide p,body .pband p{font-size:clamp(19px,2.2vw,23px);line-height:1.5;opacity:1;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+@media(max-width:430px){body .hero h1{font-size:34px;line-height:1.08}}
