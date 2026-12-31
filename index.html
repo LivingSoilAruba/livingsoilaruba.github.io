@@ -74,6 +74,8 @@ body.home{background:#f2ece0}
 .notes .acts{justify-content:center;margin-top:24px}
 @media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}.cardp figure{aspect-ratio:3/2}.split,.rose{grid-template-columns:minmax(0,1fr)}.offer{grid-template-columns:minmax(0,1fr)}.now .card{grid-template-columns:minmax(0,1fr)}.sec{padding:11vh 22px}.hero .in{padding-bottom:8vh}}
 .belong{font-size:clamp(18px,2vw,21px);color:var(--soft);margin:-4px 0 28px}
+.cards.five{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:36px}.five .cardp{grid-column:span 2}.five .cardp:nth-child(-n+2){grid-column:span 3}.five .cardp:nth-child(-n+2) figure{aspect-ratio:3/2}
+@media(max-width:760px){.cards.five{grid-template-columns:minmax(0,1fr)}.five .cardp,.five .cardp:nth-child(-n+2){grid-column:auto}}
 </style>
 <body class="home">
 <header class="hero">
@@ -118,10 +120,12 @@ body.home{background:#f2ece0}
   <span class="kick" style="display:block">Or something of your own</span>
   <h2>Bring it to the land.</h2>
   <p class="belong">Come back to the land, and to each other.</p>
-  <div class="cards">
-    <a class="cardp" href="https://wa.me/2975638268?text=Hi%20Rose%2C%20I%27d%20like%20to%20plan%20a%20team%20day"><figure><img src="img/g/313.jpg" alt="A group gathered under a tree on dry land" loading="lazy"></figure><b>A team day</b><span>A morning in a food forest for your team, school or ministry.</span></a>
-    <a class="cardp" href="https://wa.me/2975638268?text=Hi%20Rose%2C%20I%27d%20like%20a%20garden%20visit"><figure><img src="img/g/419.jpg" alt="Rose advising a garden owner, with her dog beside them" loading="lazy"></figure><b>Your garden</b><span>A visit, advice or a full food forest design.</span></a>
-    <a class="cardp" href="https://wa.me/2975638268?text=Hi%20Rose%2C%20I%27d%20like%20to%20invite%20you%20for%20a%20talk"><figure><img src="img/w-talk.jpg" alt="Rose giving a guest lecture" loading="lazy"></figure><b>A talk</b><span>A talk or guest lecture on living systems.</span></a>
+  <div class="cards five">
+    <a class="cardp" href="offer.html#curious"><figure><img src="img/g/339.jpg" alt="Rose showing visitors a plant in a green food forest" loading="lazy"></figure><b>Curious mornings</b><span>One question each season. Come and find out with me.</span></a>
+    <a class="cardp" href="offer.html#team"><figure><img src="img/g/313.jpg" alt="A group gathered under a tree on dry land" loading="lazy"></figure><b>A team day</b><span>A hike, hands in the soil, a talk, games, or a mix.</span></a>
+    <a class="cardp" href="offer.html#children"><figure><img src="img/rose-kids.jpg" alt="Rose with children in a school food forest" loading="lazy"></figure><b>Children in the soil</b><span>Lessons in the food forest, for schools and in vacations.</span></a>
+    <a class="cardp" href="offer.html#garden"><figure><img src="img/g/419.jpg" alt="Rose advising a garden owner, with her dog beside them" loading="lazy"></figure><b>Your garden</b><span>An intake, or a year of guidance.</span></a>
+    <a class="cardp" href="offer.html#talk"><figure><img src="img/w-talk.jpg" alt="Rose giving a guest lecture" loading="lazy"></figure><b>A talk</b><span>A talk or guest lecture on living systems.</span></a>
   </div>
   <p class="own2">Or an idea of your own. <a class="more" href="https://wa.me/2975638268?text=Hi%20Rose%2C%20I%20have%20an%20idea">Tell me what you have in mind →</a></p>
   <p class="synt">The SyntropicA community: 50+ people on Aruba who share what grows. <a class="more" href="https://chat.whatsapp.com/FSUigHfgf6pG2CIaMuzwPW" target="_blank" rel="noopener">Join on WhatsApp →</a></p>
